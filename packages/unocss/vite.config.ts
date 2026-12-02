@@ -1,12 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vite-plus';
-import type { RolldownPluginOption } from 'rolldown';
+import type { Rolldown } from 'vite-plus';
 import pkg from './package.json' with { type: 'json' };
 
-function cssRawPlugin(): RolldownPluginOption {
+function cssRawPlugin(): Rolldown.RolldownPluginOption {
   const rawCssQueryRE = /\.css\?raw$/;
 
-  const plugin: RolldownPluginOption = {
+  const plugin: Rolldown.RolldownPluginOption = {
     name: 'raw-css-loader',
     load(id) {
       if (!rawCssQueryRE.test(id)) return null;
