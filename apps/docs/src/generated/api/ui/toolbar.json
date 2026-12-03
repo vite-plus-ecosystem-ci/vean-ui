@@ -395,7 +395,7 @@
                 "resolvedType": null,
                 "description": "",
                 "descriptionKey": null,
-                "sourcePath": "node_modules/.pnpm/vue-router@5.5.0_@voidzero-dev+vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0b_009331be16827130bd8793fff48e283a/node_modules/vue-router/dist/index-C9OR5_k_.d.ts",
+                "sourcePath": "node_modules/.pnpm/vue-router@5.5.0_@voidzero-dev+vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889_416043b224c56869dc4fb90baedd6933/node_modules/vue-router/dist/index-C9OR5_k_.d.ts",
                 "typeParameters": ["Name extends keyof RouteMap = keyof RouteMap"],
                 "external": true,
                 "members": [],
