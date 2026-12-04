@@ -51,13 +51,13 @@
     "typecheck": "tsc --noEmit --skipLibCheck"
   },
   "dependencies": {
-    "@soybeanjs/colord": "^0.8.1"
+    "@soybeanjs/colord": "^0.9.0"
   },
   "devDependencies": {
     "happy-dom": "^21.0.4",
     "tsx": "^4.23.15",
     "typescript": "catalog:",
     "vite-plus": "catalog:",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }

@@ -95,13 +95,13 @@
   },
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/prompts": "^2.4.9",
     "@valibot/to-json-schema": "^1.8.0",
     "rimraf": "^6.1.4",
     "tsx": "^4.23.15",
     "typescript": "catalog:",
     "vite-plus": "catalog:",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }

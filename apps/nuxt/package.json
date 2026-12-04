@@ -9,17 +9,17 @@
     "preview": "nuxt preview"
   },
   "dependencies": {
-    "@nuxt/icon": "2.6.2",
-    "@nuxtjs/i18n": "10.6.0",
+    "@nuxt/icon": "2.6.4",
+    "@nuxtjs/i18n": "10.8.0",
     "@vean/theme": "workspace:^",
-    "nuxt": "^4.6.4",
-    "vue": "^3.5.45",
-    "vue-router": "^5.5.0"
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@soybeanjs/unocss-preset": "^0.2.0",
-    "@unocss/nuxt": "^66.12.0",
+    "@unocss/nuxt": "^66.13.0",
     "@vean/unocss": "workspace:^",
-    "unocss": "^66.12.0"
+    "unocss": "^66.13.0"
   }
 }
