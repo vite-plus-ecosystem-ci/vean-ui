@@ -664,7 +664,7 @@
               {
                 "name": "RadioGroupCardUi",
                 "kind": "typeAlias",
-                "type": "{ root: ClassValue; item: ClassValue; content: ClassValue; description: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; control: ClassValue; textContent: ClassValue; }",
+                "type": "{ root: ClassValue; item: ClassValue; content: ClassValue; description: ClassValue; textContent: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; control: ClassValue; }",
                 "resolvedType": null,
                 "description": "UI class overrides for the RadioGroupCard component.",
                 "descriptionKey": "api.generated.packages_aria_src_components_radio_group_types.radiogroupcardui",
@@ -2219,7 +2219,7 @@
                 "resolvedType": null,
                 "description": "",
                 "descriptionKey": null,
-                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.45/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
+                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.47/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
                 "typeParameters": [
                   "PropsOrInstance = any",
                   "RawBindings = any",
@@ -2290,7 +2290,7 @@
                 "resolvedType": null,
                 "description": "",
                 "descriptionKey": null,
-                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.45/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
+                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.47/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
                 "typeParameters": [
                   "PropsOrInstance = any",
                   "RawBindings = any",

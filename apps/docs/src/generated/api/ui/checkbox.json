@@ -533,7 +533,7 @@
               {
                 "name": "CheckboxCardUi",
                 "kind": "typeAlias",
-                "type": "{ root: ClassValue; content: ClassValue; description: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; groupRoot: ClassValue; control: ClassValue; \"indicator-icon\": ClassValue; textContent: ClassValue; }",
+                "type": "{ root: ClassValue; content: ClassValue; description: ClassValue; textContent: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; groupRoot: ClassValue; control: ClassValue; \"indicator-icon\": ClassValue; }",
                 "resolvedType": null,
                 "description": "UI class overrides for the CheckboxCard component.",
                 "descriptionKey": "api.generated.packages_aria_src_components_checkbox_types.checkboxcardui",
@@ -1432,7 +1432,7 @@
               {
                 "name": "CheckboxCardUi",
                 "kind": "typeAlias",
-                "type": "{ root: ClassValue; content: ClassValue; description: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; groupRoot: ClassValue; control: ClassValue; \"indicator-icon\": ClassValue; textContent: ClassValue; }",
+                "type": "{ root: ClassValue; content: ClassValue; description: ClassValue; textContent: ClassValue; label: ClassValue; icon: ClassValue; indicator: ClassValue; groupRoot: ClassValue; control: ClassValue; \"indicator-icon\": ClassValue; }",
                 "resolvedType": null,
                 "description": "UI class overrides for the CheckboxCard component.",
                 "descriptionKey": "api.generated.packages_aria_src_components_checkbox_types.checkboxcardui",
@@ -2868,7 +2868,7 @@
                 "resolvedType": null,
                 "description": "",
                 "descriptionKey": null,
-                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.45/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
+                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.47/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
                 "typeParameters": [
                   "PropsOrInstance = any",
                   "RawBindings = any",
@@ -4147,7 +4147,7 @@
                 "resolvedType": null,
                 "description": "",
                 "descriptionKey": null,
-                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.45/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
+                "sourcePath": "node_modules/.pnpm/@vue+runtime-core@3.5.47/node_modules/@vue/runtime-core/dist/runtime-core.d.ts",
                 "typeParameters": [
                   "PropsOrInstance = any",
                   "RawBindings = any",
