@@ -11,6 +11,7 @@ overrides:
   vite: 'catalog:'
   vitest: '5.0.5'
   typescript: 'catalog:'
+  tar: '8.1.2'
 shamefullyHoist: true
 ignoreWorkspaceRootCheck: true
 linkWorkspacePackages: true
